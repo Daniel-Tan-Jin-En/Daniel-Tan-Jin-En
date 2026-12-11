@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, I'm Daniel 👋
+
+Computer Science student at NUS, based in Singapore.
+
+- 🔭 Building **Kopi & Keys** ☕
+- 🌱 Learning Python, FastAPI, PostgreSQL and React
+- 🎯 Looking for a software / data internship (Summer 2027)
 
 <!--
 **Daniel-Tan-Jin-En/Daniel-Tan-Jin-En** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
